@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "product": "cortex-auto-v4",
+  "version": "4.0.3",
+  "channel": "stable",
+  "min_compatible_version": "4.0.0",
+  "title": "Cortex Auto v4 4.0.3",
+  "published_at": "2026-12-12T18:00:00Z",
+  "images": {
+    "backend": "ghcr.io/cortex-all/cortex-auto-v4-backend@sha256:8214b7333e0ac618b7a581a0146a50b12c49841b1bd26dabf475fbdd6efed368",
+    "frontend": "ghcr.io/cortex-all/cortex-auto-v4-frontend@sha256:6619b51828c97b8d0a3b7e8dccfe65e9ebf09cadd5b302500c3e3b442174c9e3",
+    "maintenance": "ghcr.io/cortex-all/cortex-auto-v4-maintenance@sha256:3a7033fe99b6cd3351f37c5082ed9683ec2babecaa99d4c587c932a49054ea06"
+  },
+  "migrations": {
+    "reversible": true
+  },
+  "git": {
+    "repository": "cortex-all/cortex-auto-v4",
+    "tag": "v4.0.3",
+    "commit": "ee4c6c3dd0824e00e60e26f57fb63cebbca1a8a3"
+  },
+  "notes": {
+    "summary": "Central de Operações mais simples: o prazo de resposta (SLA) deixa de ser exibido.",
+    "highlights": [],
+    "changed": [
+      "A tabela \"Solicitações sem decisão comercial\", o indicador SLA e a coluna SLA das empresas deixam de aparecer na Central de Operações."
+    ],
+    "improved": [],
+    "fixed": [],
+    "impact": "Indisponibilidade breve durante a implantação. Sem perda de dados.",
+    "security": [],
+    "cves": []
+  }
+}
