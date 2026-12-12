@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "product": "cortex-auto-v4",
+  "channel": "stable",
+  "public_key_sha256": "96e624dc2a320046",
+  "initialized_at": "2026-12-12T15:44:30+00:00"
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "product": "cortex-auto-v4",
+  "version": "4.0.1",
+  "channel": "stable",
+  "min_compatible_version": "4.0.0",
+  "title": "Cortex Auto v4 4.0.1",
+  "published_at": "2026-12-12T16:00:00Z",
+  "images": {
+    "backend": "ghcr.io/cortex-all/cortex-auto-v4-backend@sha256:75c0d395080bf917d8a052f8b21fa9e2932272347c7f0c9fe607d848511e2713",
+    "frontend": "ghcr.io/cortex-all/cortex-auto-v4-frontend@sha256:9e2e0ecb6b1c100e9020f3d742545ecc879ae065fc60c95dce3f9c77029d8ada",
+    "maintenance": "ghcr.io/cortex-all/cortex-auto-v4-maintenance@sha256:3dbbd8842b22a6ced71c244f649f5f9ea166d6dae28776d214a1583459d56358"
+  },
+  "migrations": {
+    "reversible": true
+  },
+  "git": {
+    "repository": "cortex-all/cortex-auto-v4",
+    "tag": "v4.0.1",
+    "commit": "9d1d5d184bf12590deebbaa79cdaae491bc3a149"
+  },
+  "notes": {
+    "summary": "Central de Operações e BI por empresa, robô PAN mais robusto e atualizações e notificações confiáveis: o painel diz exatamente o estado do canal de versões e os avisos chegam também ao navegador.",
+    "highlights": [
+      {
+        "title": "Central de Operações e BI",
+        "description": "Quadro por empresa com seletor, contadores e indicadores multiempresa."
+      },
+      {
+        "title": "Verificação de versões honesta",
+        "description": "Canal vazio, assinatura em falta, erro de rede ou limite de pedidos aparecem como tal, nunca como \"atualizado\"."
+      },
+      {
+        "title": "Notificações do navegador",
+        "description": "Ative em Meu Perfil e receba avisos importantes mesmo com a plataforma fechada, sem dados sensíveis no ecrã bloqueado."
+      },
+      {
+        "title": "Painel de atualizações",
+        "description": "Dez indicadores com estado real, testes de canal, assinatura, runner e notificações, histórico de verificações e progresso passo a passo."
+      },
+      {
+        "title": "Instalação pelo Coolify",
+        "description": "O Maintenance Runner passa a instalar versões assinadas pelo Coolify, com backup verificado e reversão automática do código."
+      }
+    ],
+    "changed": [
+      "Verificação automática configurável (15 a 1440 minutos) e logo após o arranque de uma nova versão.",
+      "Relatório de leads mostra clientes reprovados e repescados (aprovados após entrada maior)."
+    ],
+    "improved": [
+      "Ligação em tempo real das notificações reconecta sozinha e sincroniza o que chegou enquanto estava desligada.",
+      "Linha do tempo por condição, diagnóstico técnico e comparador de entrada e parcelas.",
+      "PAN: observador central da tela com prints classificados e agrupados."
+    ],
+    "fixed": [
+      "Uma versão encontrada por uma verificação manual não era notificada pela verificação automática.",
+      "PAN: ajuste de entrada interrompido antes de Buscar recomeça do início na mesma tentativa e retoma se interrompido.",
+      "PAN: catálogo que não carregou passa a ser falha temporária, não erro de configuração.",
+      "Envio incerto é conferido no banco no máximo 4 vezes, espaçadas, e depois vai para uma pessoa.",
+      "Histórico da entrada progressiva regista a entrada que o banco aprovou."
+    ],
+    "impact": "Indisponibilidade breve durante a implantação. Sem perda de dados.",
+    "security": [
+      "Nenhum acesso ao Docker a partir do backend; o runner usa um token do Coolify só com permissões de escrita e deploy."
+    ],
+    "cves": []
+  }
+}
