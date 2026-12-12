@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "product": "cortex-auto-v4",
+  "version": "4.0.2",
+  "channel": "stable",
+  "min_compatible_version": "4.0.0",
+  "title": "Cortex Auto v4 4.0.2",
+  "published_at": "2026-12-12T17:00:00Z",
+  "images": {
+    "backend": "ghcr.io/cortex-all/cortex-auto-v4-backend@sha256:90690c5124d0eb83bc9493973f1cb041e7d9669fad2b50eab4fcd507021cb93d",
+    "frontend": "ghcr.io/cortex-all/cortex-auto-v4-frontend@sha256:68c492b47bca7f3f0c7d010259768a178309c832e64731fab22742991e648f3d",
+    "maintenance": "ghcr.io/cortex-all/cortex-auto-v4-maintenance@sha256:54beb6b095586bbe2015d3efe9c4ac4a094c2a9e102378d5d2ec570790c097bd"
+  },
+  "migrations": {
+    "reversible": true
+  },
+  "git": {
+    "repository": "cortex-all/cortex-auto-v4",
+    "tag": "v4.0.2",
+    "commit": "d3127461382cc751ee9445a073ffaf90f442f0d6"
+  },
+  "notes": {
+    "summary": "Correção na verificação de atualizações e avisos dos bancos numa categoria própria.",
+    "highlights": [],
+    "changed": [
+      "Os avisos dos bancos (sessão, disponibilidade, erros e SLA) passam a ter a categoria Bancos nas preferências de notificação."
+    ],
+    "improved": [
+      "Guias atualizados: notificações do navegador e painel de atualizações."
+    ],
+    "fixed": [
+      "Verificar atualizações uma segunda vez mostrava \"Não foi possível consultar o servidor de atualizações\" quando nada tinha mudado no canal."
+    ],
+    "impact": "Indisponibilidade breve durante a implantação. Sem perda de dados.",
+    "security": [],
+    "cves": []
+  }
+}
