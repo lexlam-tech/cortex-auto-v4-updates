@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "product": "cortex-auto-v4",
+  "version": "4.0.5",
+  "channel": "stable",
+  "min_compatible_version": "4.0.0",
+  "title": "Cortex Auto v4 4.0.5",
+  "published_at": "2026-12-13T13:00:00Z",
+  "images": {
+    "backend": "ghcr.io/cortex-all/cortex-auto-v4-backend@sha256:1f5c6c6f9bd924992b9921345491a3045295e53ecce6b091d289079fab229464",
+    "frontend": "ghcr.io/cortex-all/cortex-auto-v4-frontend@sha256:1f954a527ea1012f8165bca39216cad34fb34a932960aa1d988cf0740af4f6d3",
+    "maintenance": "ghcr.io/cortex-all/cortex-auto-v4-maintenance@sha256:685094738750ffbceee85e2ce8ddb524a6e77e0522c0c6c020d1819d25769521"
+  },
+  "migrations": {
+    "reversible": true
+  },
+  "git": {
+    "repository": "cortex-all/cortex-auto-v4",
+    "tag": "v4.0.5",
+    "commit": "92d749f1ed16ba94adfd724fff69f863a2c355ae"
+  },
+  "notes": {
+    "summary": "Durante a atualização a plataforma fica toda indisponível (página de manutenção), e o robô do PAN segue o roteiro: Tab, envio pelo teclado e recomeço do zero.",
+    "highlights": [],
+    "changed": [
+      "Durante a atualização ninguém acede à plataforma: login, telas e API mostram a página de manutenção até ao fim.",
+      "Cada nova entrada no PAN é simulada do início, numa tela limpa."
+    ],
+    "improved": [
+      "Se o PAN não recebeu o envio, a consulta é reenviada em vez de ficar parada.",
+      "Uma tela do banco travada é reiniciada sozinha, sem segurar a fila."
+    ],
+    "fixed": [
+      "Consultas que estavam na fila não se perdem quando o serviço reinicia.",
+      "Uma consulta interrompida antes do envio é refeita do zero, sem ir para análise manual."
+    ],
+    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
+    "security": [],
+    "cves": []
+  }
+}
