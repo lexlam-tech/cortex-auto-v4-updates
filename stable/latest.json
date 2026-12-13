@@ -1,39 +1,31 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.0.6",
+  "version": "4.0.7",
   "channel": "stable",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.0.6",
-  "published_at": "2026-12-13T14:00:00Z",
+  "title": "Cortex Auto v4 4.0.7",
+  "published_at": "2026-12-13T15:00:00Z",
   "images": {
-    "backend": "ghcr.io/cortex-all/cortex-auto-v4-backend@sha256:115d71a6e0fc8b1b293a6f7aba1b49e1aab94a89d0b202d0aef544851185cec4",
-    "frontend": "ghcr.io/cortex-all/cortex-auto-v4-frontend@sha256:d2b68ed7e024d24417165058c517d89c86a4bf57c04ad94013b126df7f7dcac0",
-    "maintenance": "ghcr.io/cortex-all/cortex-auto-v4-maintenance@sha256:614b3cd4b1c69cbf414f5b64968156e947b81a3f0e1fd98fcfd12d7ab90502f2"
+    "backend": "ghcr.io/cortex-all/cortex-auto-v4-backend@sha256:eaee7179b815ba25f28cde72a78a66fb4481e98b64c2e9daad3fa459fd3d51d8",
+    "frontend": "ghcr.io/cortex-all/cortex-auto-v4-frontend@sha256:c39c6c9409bf061e90825e2ba7b42eb1e36c455d230cf14d9d1308cbcd4fb5c1",
+    "maintenance": "ghcr.io/cortex-all/cortex-auto-v4-maintenance@sha256:e666f97ea8d86e296cf5c26c65c5374ce5cdeff871a25ca9178ecf4cbeee9670"
   },
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.0.6",
-    "commit": "2da4b30e6779249d05bc4ac52ce056b7dc013151"
+    "tag": "v4.0.7",
+    "commit": "e1abd3ef7db5d6d1745bb363915d2d060056beaf"
   },
   "notes": {
-    "summary": "Durante a atualização a plataforma fica toda indisponível (página de manutenção), e o robô do PAN segue o roteiro: Tab, envio pelo teclado e recomeço do zero.",
+    "summary": "O aviso de nova versão deixa de mostrar versões antigas depois de uma atualização.",
     "highlights": [],
-    "changed": [
-      "Durante a atualização ninguém acede à plataforma: login, telas e API mostram a página de manutenção até ao fim.",
-      "Cada nova entrada no PAN é simulada do início, numa tela limpa."
-    ],
-    "improved": [
-      "Se o PAN não recebeu o envio, a consulta é reenviada em vez de ficar parada.",
-      "Uma tela do banco travada é reiniciada sozinha, sem segurar a fila."
-    ],
+    "changed": [],
+    "improved": [],
     "fixed": [
-      "A atualização pelo ecrã de administração volta a funcionar (o Cloudflare bloqueava o runner).",
-      "Consultas que estavam na fila não se perdem quando o serviço reinicia.",
-      "Uma consulta interrompida antes do envio é refeita do zero, sem ir para análise manual."
+      "Depois de atualizar, o aviso \"Nova versão\" já não oferece uma versão mais antiga do que a instalada."
     ],
     "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
     "security": [],
