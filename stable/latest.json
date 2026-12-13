@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.0.5",
+  "version": "4.0.6",
   "channel": "stable",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.0.5",
-  "published_at": "2026-12-13T13:00:00Z",
+  "title": "Cortex Auto v4 4.0.6",
+  "published_at": "2026-12-13T14:00:00Z",
   "images": {
-    "backend": "ghcr.io/cortex-all/cortex-auto-v4-backend@sha256:1f5c6c6f9bd924992b9921345491a3045295e53ecce6b091d289079fab229464",
-    "frontend": "ghcr.io/cortex-all/cortex-auto-v4-frontend@sha256:1f954a527ea1012f8165bca39216cad34fb34a932960aa1d988cf0740af4f6d3",
-    "maintenance": "ghcr.io/cortex-all/cortex-auto-v4-maintenance@sha256:685094738750ffbceee85e2ce8ddb524a6e77e0522c0c6c020d1819d25769521"
+    "backend": "ghcr.io/cortex-all/cortex-auto-v4-backend@sha256:115d71a6e0fc8b1b293a6f7aba1b49e1aab94a89d0b202d0aef544851185cec4",
+    "frontend": "ghcr.io/cortex-all/cortex-auto-v4-frontend@sha256:d2b68ed7e024d24417165058c517d89c86a4bf57c04ad94013b126df7f7dcac0",
+    "maintenance": "ghcr.io/cortex-all/cortex-auto-v4-maintenance@sha256:614b3cd4b1c69cbf414f5b64968156e947b81a3f0e1fd98fcfd12d7ab90502f2"
   },
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.0.5",
-    "commit": "92d749f1ed16ba94adfd724fff69f863a2c355ae"
+    "tag": "v4.0.6",
+    "commit": "2da4b30e6779249d05bc4ac52ce056b7dc013151"
   },
   "notes": {
     "summary": "Durante a atualização a plataforma fica toda indisponível (página de manutenção), e o robô do PAN segue o roteiro: Tab, envio pelo teclado e recomeço do zero.",
@@ -31,6 +31,7 @@
       "Uma tela do banco travada é reiniciada sozinha, sem segurar a fila."
     ],
     "fixed": [
+      "A atualização pelo ecrã de administração volta a funcionar (o Cloudflare bloqueava o runner).",
       "Consultas que estavam na fila não se perdem quando o serviço reinicia.",
       "Uma consulta interrompida antes do envio é refeita do zero, sem ir para análise manual."
     ],
