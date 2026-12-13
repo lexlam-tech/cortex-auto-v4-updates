@@ -1,32 +1,38 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.0.3",
+  "version": "4.0.4",
   "channel": "stable",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.0.3",
-  "published_at": "2026-12-12T18:00:00Z",
+  "title": "Cortex Auto v4 4.0.4",
+  "published_at": "2026-12-13T12:00:00Z",
   "images": {
-    "backend": "ghcr.io/cortex-all/cortex-auto-v4-backend@sha256:8214b7333e0ac618b7a581a0146a50b12c49841b1bd26dabf475fbdd6efed368",
-    "frontend": "ghcr.io/cortex-all/cortex-auto-v4-frontend@sha256:6619b51828c97b8d0a3b7e8dccfe65e9ebf09cadd5b302500c3e3b442174c9e3",
-    "maintenance": "ghcr.io/cortex-all/cortex-auto-v4-maintenance@sha256:3a7033fe99b6cd3351f37c5082ed9683ec2babecaa99d4c587c932a49054ea06"
+    "backend": "ghcr.io/cortex-all/cortex-auto-v4-backend@sha256:a1f4806b178b4ce4575dfbda56833d63131cda43555cbf809acd065d3851d38a",
+    "frontend": "ghcr.io/cortex-all/cortex-auto-v4-frontend@sha256:7a65ca9294f4aff977dbb4a27acace1a40ef5e9989f20c02148f8a9938262929",
+    "maintenance": "ghcr.io/cortex-all/cortex-auto-v4-maintenance@sha256:4b02edba31f87e29bd58e783747fc33fae2657377bac5c84c7fdec9034df7e8a"
   },
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.0.3",
-    "commit": "ee4c6c3dd0824e00e60e26f57fb63cebbca1a8a3"
+    "tag": "v4.0.4",
+    "commit": "580365e9665d903427fe2242f19a5ed69edb574e"
   },
   "notes": {
-    "summary": "Central de Operações mais simples: o prazo de resposta (SLA) deixa de ser exibido.",
+    "summary": "Robô do PAN mais fiel ao roteiro: preenche com Tab, envia pelo teclado e recomeça do zero quando algo falha.",
     "highlights": [],
     "changed": [
-      "A tabela \"Solicitações sem decisão comercial\", o indicador SLA e a coluna SLA das empresas deixam de aparecer na Central de Operações."
+      "Cada nova entrada no PAN é simulada do início, numa tela limpa."
     ],
-    "improved": [],
-    "fixed": [],
+    "improved": [
+      "Se o PAN não recebeu o envio, a consulta é reenviada em vez de ficar parada.",
+      "Uma tela do banco travada é reiniciada sozinha, sem segurar a fila."
+    ],
+    "fixed": [
+      "Consultas que estavam na fila não se perdem quando o serviço reinicia.",
+      "Uma consulta interrompida antes do envio é refeita do zero, sem ir para análise manual."
+    ],
     "impact": "Indisponibilidade breve durante a implantação. Sem perda de dados.",
     "security": [],
     "cves": []
