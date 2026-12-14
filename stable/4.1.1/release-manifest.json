@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "product": "cortex-auto-v4",
+  "version": "4.1.1",
+  "channel": "stable",
+  "build": "source",
+  "min_compatible_version": "4.0.0",
+  "title": "Cortex Auto v4 4.1.1",
+  "published_at": "2026-12-14T08:10:00Z",
+  "images": {},
+  "migrations": {
+    "reversible": true
+  },
+  "git": {
+    "repository": "cortex-all/cortex-auto-v4",
+    "tag": "v4.1.1",
+    "commit": "e4299d6df0334551a425f5460ba5632caf96ba80"
+  },
+  "notes": {
+    "summary": "Banco BV completo, alertas operacionais na tela, relatórios mais legíveis, plataforma mais estável e atualizações que já não dependem do GitHub Actions.",
+    "highlights": [
+      "Robô do Banco BV com o roteiro da empresa, leitura da ficha depois de Simular e regras comerciais permanentes.",
+      "Nova tela de Alertas: destinatários com confirmação por e-mail, categorias, gravidade, e-mail e push, escalonamento e histórico."
+    ],
+    "changed": [
+      "Novas versões são publicadas e instaladas a partir do código assinado, sem depender do GitHub Actions.",
+      "Linhas de um lote com erro técnico são refeitas no fim do lote.",
+      "Política de preço do PAN por empresa e condições pesquisadas visíveis em todas as telas."
+    ],
+    "improved": [
+      "Gráficos dos relatórios com marcadores e traços diferentes por série, legíveis sem depender só da cor.",
+      "Histórico compacto com resultado consolidado e melhor parcela.",
+      "Robôs com prioridade menor que a web e limite de memória; alerta de memória da máquina no limite."
+    ],
+    "fixed": [
+      "O navegador dos bancos arranca em servidores com menos processadores.",
+      "As ligações em tempo real (notificações) já não caem a cada poucos segundos.",
+      "Consulta nunca fica presa quando a fila está em baixo; sessão antiga do banco deixa de aparecer como conectada.",
+      "Erro técnico depois de Buscar nunca é tratado como recusa."
+    ],
+    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados. O novo dashboard inteligente continua desligado em produção.",
+    "security": [
+      "Ver o CPF completo exige permissão própria e fica auditado."
+    ],
+    "cves": []
+  }
+}
