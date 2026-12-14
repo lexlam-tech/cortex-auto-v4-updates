@@ -1,26 +1,32 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.1.1",
+  "version": "4.1.2",
   "channel": "stable",
   "build": "source",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.1.1",
-  "published_at": "2026-12-14T08:10:00Z",
+  "title": "Cortex Auto v4 4.1.2",
+  "published_at": "2026-12-14T08:30:00Z",
   "images": {},
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.1.1",
-    "commit": "e4299d6df0334551a425f5460ba5632caf96ba80"
+    "tag": "v4.1.2",
+    "commit": "81738f27c9f564ec4ce597073e53ecaa7c197c11"
   },
   "notes": {
-    "summary": "Banco BV completo, alertas operacionais na tela, relatórios mais legíveis, plataforma mais estável e atualizações que já não dependem do GitHub Actions.",
+    "summary": "Atualizações pela tela sem depender do GitHub Actions; inclui tudo da 4.1.1 (Banco BV, alertas operacionais, relatórios mais legíveis, plataforma mais estável).",
     "highlights": [
-      "Robô do Banco BV com o roteiro da empresa, leitura da ficha depois de Simular e regras comerciais permanentes.",
-      "Nova tela de Alertas: destinatários com confirmação por e-mail, categorias, gravidade, e-mail e push, escalonamento e histórico."
+      {
+        "title": "Banco BV",
+        "description": "Robô do Banco BV com o roteiro da empresa, leitura da ficha depois de Simular e regras comerciais permanentes."
+      },
+      {
+        "title": "Alertas operacionais",
+        "description": "Nova tela de Alertas: destinatários com confirmação por e-mail, categorias, gravidade, e-mail e push, escalonamento e histórico."
+      }
     ],
     "changed": [
       "Novas versões são publicadas e instaladas a partir do código assinado, sem depender do GitHub Actions.",
@@ -33,6 +39,7 @@
       "Robôs com prioridade menor que a web e limite de memória; alerta de memória da máquina no limite."
     ],
     "fixed": [
+      "O aviso de nova versão volta a funcionar: as notas da versão seguem o formato que a instalação valida.",
       "O navegador dos bancos arranca em servidores com menos processadores.",
       "As ligações em tempo real (notificações) já não caem a cada poucos segundos.",
       "Consulta nunca fica presa quando a fila está em baixo; sessão antiga do banco deixa de aparecer como conectada.",
