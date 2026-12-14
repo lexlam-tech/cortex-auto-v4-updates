@@ -1,42 +1,44 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.2.0",
+  "version": "4.3.0",
   "channel": "stable",
   "build": "source",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.2.0",
-  "published_at": "2026-12-14T09:00:00Z",
+  "title": "Cortex Auto v4 4.3.0",
+  "published_at": "2026-12-14T10:00:00Z",
   "images": {},
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.2.0",
-    "commit": "a11879f27cc0831c370a3c96aef46af16df290e3"
+    "tag": "v4.3.0",
+    "commit": "0c031fde4d334f1fd92e6fa77a6d7d1923ef21b9"
   },
   "notes": {
-    "summary": "Arquitetura comercial corrigida: identidade visual única da assessoria, empresas clientes com dados comerciais e consultas de contas bancárias diferentes em paralelo.",
+    "summary": "Configuração guiada das empresas clientes, manuais refeitos e manuais em PDF com a identidade da assessoria.",
     "highlights": [
       {
-        "title": "Identidade visual única",
-        "description": "PDFs, fichas e páginas de verificação usam sempre a identidade da assessoria; a empresa aparece como empresa atendida."
+        "title": "Configuração guiada da empresa",
+        "description": "Página da empresa com secções, visão geral com progresso e checklist, assistente passo a passo e diagnóstico da configuração."
       },
       {
-        "title": "Contas bancárias em paralelo",
-        "description": "Consultas de contas diferentes do mesmo banco correm ao mesmo tempo; a mesma conta continua uma consulta por vez."
+        "title": "Manuais novos",
+        "description": "Manual de utilização, do administrador e de integração refeitos, com exemplos em seis linguagens e PDFs gerados da documentação online."
       }
     ],
     "changed": [
-      "A identidade visual por empresa foi retirada; os dados comerciais da empresa ganharam campos próprios.",
-      "A pausa entre clientes de uma empresa já não atrasa as consultas das outras empresas."
+      "Usuários e acessos, Integrações e API, Webhook de retorno e Conector de rede (opcional) passaram a ter secções próprias, explicadas sem termos técnicos.",
+      "O endereço /manual-de-integracao abre a nova documentação de integração; o PDF fica em /manual-de-integracao.pdf."
     ],
     "improved": [
-      "Lotes registam a origem, a versão da configuração bancária e os contadores de processadas, concluídas e pendentes.",
-      "Central de Operações com filtro por conta bancária e aviso de conta partilhada."
+      "Teste do webhook de retorno com dados fictícios, com as mesmas regras de destino das entregas reais.",
+      "Histórico de alterações da empresa e indicadores de uso do token da API."
     ],
-    "fixed": [],
+    "fixed": [
+      "Os botões de modelo de planilha da Consulta em lote voltaram a baixar o arquivo."
+    ],
     "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
     "security": [],
     "cves": []
