@@ -1,54 +1,44 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.1.2",
+  "version": "4.2.0",
   "channel": "stable",
   "build": "source",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.1.2",
-  "published_at": "2026-12-14T08:30:00Z",
+  "title": "Cortex Auto v4 4.2.0",
+  "published_at": "2026-12-14T09:00:00Z",
   "images": {},
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.1.2",
-    "commit": "81738f27c9f564ec4ce597073e53ecaa7c197c11"
+    "tag": "v4.2.0",
+    "commit": "a11879f27cc0831c370a3c96aef46af16df290e3"
   },
   "notes": {
-    "summary": "Atualizações pela tela sem depender do GitHub Actions; inclui tudo da 4.1.1 (Banco BV, alertas operacionais, relatórios mais legíveis, plataforma mais estável).",
+    "summary": "Arquitetura comercial corrigida: identidade visual única da assessoria, empresas clientes com dados comerciais e consultas de contas bancárias diferentes em paralelo.",
     "highlights": [
       {
-        "title": "Banco BV",
-        "description": "Robô do Banco BV com o roteiro da empresa, leitura da ficha depois de Simular e regras comerciais permanentes."
+        "title": "Identidade visual única",
+        "description": "PDFs, fichas e páginas de verificação usam sempre a identidade da assessoria; a empresa aparece como empresa atendida."
       },
       {
-        "title": "Alertas operacionais",
-        "description": "Nova tela de Alertas: destinatários com confirmação por e-mail, categorias, gravidade, e-mail e push, escalonamento e histórico."
+        "title": "Contas bancárias em paralelo",
+        "description": "Consultas de contas diferentes do mesmo banco correm ao mesmo tempo; a mesma conta continua uma consulta por vez."
       }
     ],
     "changed": [
-      "Novas versões são publicadas e instaladas a partir do código assinado, sem depender do GitHub Actions.",
-      "Linhas de um lote com erro técnico são refeitas no fim do lote.",
-      "Política de preço do PAN por empresa e condições pesquisadas visíveis em todas as telas."
+      "A identidade visual por empresa foi retirada; os dados comerciais da empresa ganharam campos próprios.",
+      "A pausa entre clientes de uma empresa já não atrasa as consultas das outras empresas."
     ],
     "improved": [
-      "Gráficos dos relatórios com marcadores e traços diferentes por série, legíveis sem depender só da cor.",
-      "Histórico compacto com resultado consolidado e melhor parcela.",
-      "Robôs com prioridade menor que a web e limite de memória; alerta de memória da máquina no limite."
+      "Lotes registam a origem, a versão da configuração bancária e os contadores de processadas, concluídas e pendentes.",
+      "Central de Operações com filtro por conta bancária e aviso de conta partilhada."
     ],
-    "fixed": [
-      "O aviso de nova versão volta a funcionar: as notas da versão seguem o formato que a instalação valida.",
-      "O navegador dos bancos arranca em servidores com menos processadores.",
-      "As ligações em tempo real (notificações) já não caem a cada poucos segundos.",
-      "Consulta nunca fica presa quando a fila está em baixo; sessão antiga do banco deixa de aparecer como conectada.",
-      "Erro técnico depois de Buscar nunca é tratado como recusa."
-    ],
-    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados. O novo dashboard inteligente continua desligado em produção.",
-    "security": [
-      "Ver o CPF completo exige permissão própria e fica auditado."
-    ],
+    "fixed": [],
+    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
+    "security": [],
     "cves": []
   }
 }
