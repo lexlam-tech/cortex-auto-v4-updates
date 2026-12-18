@@ -1,39 +1,35 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.4.1",
+  "version": "4.4.2",
   "channel": "stable",
   "build": "source",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.4.1",
-  "published_at": "2026-12-18T16:30:00Z",
+  "title": "Cortex Auto v4 4.4.2",
+  "published_at": "2026-12-18T17:30:00Z",
   "images": {},
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.4.1",
-    "commit": "a7226d2322b85db2646f64ee43aef913683e1045"
+    "tag": "v4.4.2",
+    "commit": "3e5128504d226562c4262ac63b48c351fb1aba5b"
   },
   "notes": {
-    "summary": "PAN: a saída pelo Cloudflare WARP renova-se sozinha quando o portal recusa o endereço (Access Denied). Banco Bradesco preparado no catálogo.",
+    "summary": "Telas mais rápidas: muito menos pedidos ao servidor a cada clique. Inclui a renovação automática da saída do PAN (4.4.1).",
     "highlights": [
       {
-        "title": "PAN: saída de rede que se renova sozinha",
-        "description": "Quando o portal do PAN mostra \"Access Denied\" (recusa do endereço de saída, não resposta do banco), a plataforma pede ao WARP um endereço novo e recarrega a página, sem intervenção. A sessão fica indisponível enquanto isso e nenhuma consulta é contada como recusa."
-      },
-      {
-        "title": "Banco Bradesco em preparação",
-        "description": "O Bradesco aparece no catálogo de bancos como Em preparação. Fica pronto para ligar quando o acesso ao portal for entregue e mapeado."
+        "title": "Telas mais rápidas",
+        "description": "Abrir o histórico passa de 26 para 9 pedidos ao servidor: as tabelas pedem a página uma só vez, a faixa de manutenção reaproveita a consulta do bloqueio de atualização e voltar à aba faz um único refresh."
       }
     ],
     "changed": [],
     "improved": [
-      "No máximo uma renovação da saída a cada 2 minutos, nunca durante um login automático nem com uma consulta a usar o navegador; se religar não chegar, a segunda tentativa cria uma identidade WARP nova."
+      "Voltar à aba, ganhar foco e religar os avisos ao mesmo tempo dão um só refresh, sem cancelar pedidos a caminho."
     ],
     "fixed": [
-      "Com o WARP ligado, o PAN podia continuar em \"Access Denied\" até alguém religar o WARP à mão."
+      "Tabelas pediam a primeira página duas vezes ao abrir."
     ],
     "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
     "security": [],
