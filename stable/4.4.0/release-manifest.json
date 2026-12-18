@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "product": "cortex-auto-v4",
+  "version": "4.4.0",
+  "channel": "stable",
+  "build": "source",
+  "min_compatible_version": "4.0.0",
+  "title": "Cortex Auto v4 4.4.0",
+  "published_at": "2026-12-18T14:00:00Z",
+  "images": {},
+  "migrations": {
+    "reversible": true
+  },
+  "git": {
+    "repository": "cortex-all/cortex-auto-v4",
+    "tag": "v4.4.0",
+    "commit": "17ce2656bca9992b88c3a6cd8289b7e68a3585b1"
+  },
+  "notes": {
+    "summary": "Aprovação condicionada a devedor solidário no Motrix, exclusão de empresas, pausa e retomada de lotes, distribuição justa entre empresas, recuperação do navegador do banco e entrada progressiva no Motrix.",
+    "highlights": [
+      {
+        "title": "Distribuição justa entre empresas",
+        "description": "Consultas individuais, API e webhook passam à frente de lotes grandes; nenhuma empresa bloqueia as outras e consultas antigas ou perto do prazo ganham prioridade."
+      },
+      {
+        "title": "Incidentes e avisos com escalonamento",
+        "description": "Um incidente por problema (sem um alerta novo por minuto), com aviso inicial, reforço, escalonamento e lembrete, reconhecimento na Central e registro de entrega por canal."
+      },
+      {
+        "title": "Recuperação do navegador do banco",
+        "description": "Uma tela congelada é trocada sem reiniciar o navegador; quando só uma pessoa resolve, as consultas esperam na fila sem gastar tentativas e retomam sozinhas."
+      },
+      {
+        "title": "Motrix: entrada progressiva e aprovação condicionada a devedor solidário",
+        "description": "Com a proposta recusada, o Motrix refaz a simulação do início com 10%, 20% e 30% de entrada, como no PAN. \"Crédito disponível somente com avalista\" passa a ser Aprovação condicionada a devedor solidário: não conta como aprovação nem como recusa, tem etiqueta própria no histórico (Motrix · Solidário), filtro e orientação para o vendedor. Os resultados já recebidos são reclassificados sem repetir consultas e sem avisos aos parceiros."
+      },
+      {
+        "title": "Excluir e desativar empresas",
+        "description": "A lista de empresas tem os botões Desativar e Excluir. Excluir é definitivo (consultas, resultados, lotes, leads e bancos da empresa), mostra o que vai sair e pede o nome da empresa para confirmar."
+      }
+    ],
+    "changed": [
+      "Uma retentativa técnica do lote usa o mesmo registro da linha (histórico de execução): o lote não cresce e nenhum cliente é contado duas vezes.",
+      "O detalhe do lote mostra lote original, clientes únicos, retentativas, registros operacionais, consultas bancárias, tentativas técnicas, condições comerciais e recuperações.",
+      "Em tablets o menu lateral passa a abrir pelo botão de menu, como no celular.",
+      "Lotes podem ser pausados e retomados: em pausa nenhum cliente novo é enviado e a retomada continua da linha onde parou.",
+      "Uma linha sem estado usa o estado confirmado numa consulta anterior do mesmo cliente; um estado presumido nunca conta.",
+      "Botões Pausar e Retomar no detalhe do lote.",
+      "Filtros no histórico: Aprovação condicionada, UF pendente e UF fora da área do banco.",
+      "API de resultados 2.1: campos novos commercial_status, condition e conditions (aditivos; o status antigo não muda).",
+      "PDFs SDR e do cliente com a oportunidade de devedor solidário, sem prometer crédito."
+    ],
+    "improved": [
+      "Limite global de consultas simultâneas nos portais, que desce em degraus quando a memória do servidor aperta e volta aos poucos.",
+      "Botão Refazer erros técnicos no lote, que nunca reenvia o que o banco pode já ter recebido.",
+      "Horário de silêncio e degraus de escalonamento configuráveis na tela de Alertas.",
+      "Depois de o sistema operativo matar processos por falta de memória, novas consultas de portal esperam 5 minutos antes de começar.",
+      "Erros do BV em campos que não retêm o valor dizem qual foi o campo.",
+      "Navegador do banco sem resposta há 3 minutos é reiniciado sozinho (só aquela sessão, nunca a meio de uma consulta).",
+      "Portal a dizer \"Serviço indisponível\" há 10 minutos: o navegador é reiniciado e o login automático entra de novo (no máximo uma vez a cada 30 minutos)."
+    ],
+    "fixed": [
+      "Navegador congelado já reiniciado o máximo da hora deixava a consulta em erro técnico sem nada ter ido ao banco.",
+      "A mensagem de tela congelada prometia login automático também onde ele está desligado.",
+      "A ficha comercial na tela mostrava Empresa parceira em vez de Empresa atendida.",
+      "Com o Redis fora, a API respondia erro 500 a novas consultas; agora aceita e grava, e as filas retomam quando o Redis volta.",
+      "Uma falha do portal durante a conferência de um envio incerto deixava a consulta presa em execução; agora a conferência é reagendada."
+    ],
+    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados. A atualização reclassifica as respostas do Motrix \"somente com avalista\" como aprovação condicionada.",
+    "security": [],
+    "cves": []
+  }
+}
