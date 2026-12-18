@@ -1,35 +1,37 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.4.3",
+  "version": "4.4.4",
   "channel": "stable",
   "build": "source",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.4.3",
-  "published_at": "2026-12-18T18:30:00Z",
+  "title": "Cortex Auto v4 4.4.4",
+  "published_at": "2026-12-18T19:30:00Z",
   "images": {},
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.4.3",
-    "commit": "bc9cecd584f5672a0b6ae03eb0ff92eefb2d7be5"
+    "tag": "v4.4.4",
+    "commit": "0f5f4bd263f173bacb5f83e98e65a8002abc7d96"
   },
   "notes": {
-    "summary": "PAN volta a abrir em produção: o navegador dos bancos passa a ser o Google Chrome, como no v3.",
+    "summary": "Muito menos e-mails de alerta: avisos de sessão só na abertura e no restabelecimento, quedas curtas ignoradas e lembretes a cada 2 horas. Inclui o Google Chrome no navegador dos bancos (4.4.3).",
     "highlights": [
       {
-        "title": "Navegador dos bancos em Google Chrome",
-        "description": "O portal do PAN recusava o Chromium (\"Access Denied\") mesmo pela saída WARP. Com o Google Chrome, como no v3, abre normalmente. Os logins guardados continuam."
+        "title": "Alertas por e-mail sem ruído",
+        "description": "\"Sessão instável\" e outros avisos mandam e-mail só quando abrem e quando se resolvem; reforços e lembretes ficam no sino. Quedas de sessão de menos de 2 minutos não contam, o restabelecido só sai depois de 10 minutos estável, e os lembretes de incidentes graves passam a cada 2 horas (antes a cada 30 minutos)."
       }
     ],
-    "changed": [],
+    "changed": [
+      "Escada padrão dos alertas: 5, 15 e 30 minutos e lembrete a cada 2 horas. Uma escada escolhida na tela de Alertas não muda."
+    ],
     "improved": [],
     "fixed": [
-      "PAN mostrava \"Access Denied\" no navegador do banco em produção."
+      "O monitor de sessões mandava e-mails seguidos por quedas de segundos."
     ],
-    "impact": "A plataforma fica indisponível durante a atualização e os navegadores dos bancos reabrem. Sem perda de dados.",
+    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
     "security": [],
     "cves": []
   }
