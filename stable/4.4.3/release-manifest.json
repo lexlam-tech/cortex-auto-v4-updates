@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "product": "cortex-auto-v4",
+  "version": "4.4.3",
+  "channel": "stable",
+  "build": "source",
+  "min_compatible_version": "4.0.0",
+  "title": "Cortex Auto v4 4.4.3",
+  "published_at": "2026-12-18T18:30:00Z",
+  "images": {},
+  "migrations": {
+    "reversible": true
+  },
+  "git": {
+    "repository": "cortex-all/cortex-auto-v4",
+    "tag": "v4.4.3",
+    "commit": "bc9cecd584f5672a0b6ae03eb0ff92eefb2d7be5"
+  },
+  "notes": {
+    "summary": "PAN volta a abrir em produção: o navegador dos bancos passa a ser o Google Chrome, como no v3.",
+    "highlights": [
+      {
+        "title": "Navegador dos bancos em Google Chrome",
+        "description": "O portal do PAN recusava o Chromium (\"Access Denied\") mesmo pela saída WARP. Com o Google Chrome, como no v3, abre normalmente. Os logins guardados continuam."
+      }
+    ],
+    "changed": [],
+    "improved": [],
+    "fixed": [
+      "PAN mostrava \"Access Denied\" no navegador do banco em produção."
+    ],
+    "impact": "A plataforma fica indisponível durante a atualização e os navegadores dos bancos reabrem. Sem perda de dados.",
+    "security": [],
+    "cves": []
+  }
+}
