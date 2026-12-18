@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "product": "cortex-auto-v4",
+  "version": "4.4.1",
+  "channel": "stable",
+  "build": "source",
+  "min_compatible_version": "4.0.0",
+  "title": "Cortex Auto v4 4.4.1",
+  "published_at": "2026-12-18T16:30:00Z",
+  "images": {},
+  "migrations": {
+    "reversible": true
+  },
+  "git": {
+    "repository": "cortex-all/cortex-auto-v4",
+    "tag": "v4.4.1",
+    "commit": "a7226d2322b85db2646f64ee43aef913683e1045"
+  },
+  "notes": {
+    "summary": "PAN: a saída pelo Cloudflare WARP renova-se sozinha quando o portal recusa o endereço (Access Denied). Banco Bradesco preparado no catálogo.",
+    "highlights": [
+      {
+        "title": "PAN: saída de rede que se renova sozinha",
+        "description": "Quando o portal do PAN mostra \"Access Denied\" (recusa do endereço de saída, não resposta do banco), a plataforma pede ao WARP um endereço novo e recarrega a página, sem intervenção. A sessão fica indisponível enquanto isso e nenhuma consulta é contada como recusa."
+      },
+      {
+        "title": "Banco Bradesco em preparação",
+        "description": "O Bradesco aparece no catálogo de bancos como Em preparação. Fica pronto para ligar quando o acesso ao portal for entregue e mapeado."
+      }
+    ],
+    "changed": [],
+    "improved": [
+      "No máximo uma renovação da saída a cada 2 minutos, nunca durante um login automático nem com uma consulta a usar o navegador; se religar não chegar, a segunda tentativa cria uma identidade WARP nova."
+    ],
+    "fixed": [
+      "Com o WARP ligado, o PAN podia continuar em \"Access Denied\" até alguém religar o WARP à mão."
+    ],
+    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
+    "security": [],
+    "cves": []
+  }
+}
