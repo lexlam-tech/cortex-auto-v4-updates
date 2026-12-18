@@ -1,39 +1,37 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.4.5",
+  "version": "4.4.6",
   "channel": "stable",
   "build": "source",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.4.5",
-  "published_at": "2026-12-18T21:40:00Z",
+  "title": "Cortex Auto v4 4.4.6",
+  "published_at": "2026-12-18T22:00:00Z",
   "images": {},
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.4.5",
-    "commit": "44dfd9398237779f4c528142c97a86efa98f7132"
+    "tag": "v4.4.6",
+    "commit": "f3b61e2a31eb06fd5e4d26adcade0c37886aefe0"
   },
   "notes": {
-    "summary": "Navegadores dos bancos num clique: novo painel com todas as empresas e bancos, e o nome da empresa e do banco sempre no topo do navegador.",
+    "summary": "Uma conta no banco, um navegador: empresas com o mesmo login no banco passam a usar o mesmo navegador. Resolve o erro de reCAPTCHA do BV quando duas empresas usam o mesmo acesso.",
     "highlights": [
       {
-        "title": "Navegadores dos bancos",
-        "description": "Novo item no menu Operação: cada empresa com os seus bancos, a situação da sessão no portal e o botão Abrir. Sem passar por Empresas → empresa → Bancos."
-      },
-      {
-        "title": "Sempre sabe onde está",
-        "description": "No topo do navegador do banco aparecem a empresa e o banco (também no título da aba), com uma lista para trocar de empresa ou banco e o botão Todos para voltar ao painel."
+        "title": "BV sem erro de reCAPTCHA com acesso partilhado",
+        "description": "Com uma empresa já dentro do BV, o login da segunda empresa com o mesmo usuário era recusado (\"Não foi possível validar o acesso (reCAPTCHA)\"). Agora as duas usam o mesmo navegador e a mesma sessão; as consultas continuam uma de cada vez por conta."
       }
     ],
-    "changed": [],
-    "improved": [
-      "Catálogo de bancos: cada banco mostra as empresas que o usam, com a situação da sessão; o nome abre o navegador daquela empresa."
+    "changed": [
+      "Empresas com o mesmo login num banco (ligado) partilham o navegador desse banco. Com logins diferentes, cada empresa continua com o seu."
     ],
-    "fixed": [],
-    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
+    "improved": [],
+    "fixed": [
+      "BV: \"Não foi possível validar o acesso (reCAPTCHA)\" na segunda empresa com o mesmo acesso."
+    ],
+    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados. Pode ser preciso entrar de novo num banco que estava conectado só na segunda empresa.",
     "security": [],
     "cves": []
   }
