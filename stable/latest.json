@@ -1,37 +1,44 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.4.6",
+  "version": "4.4.7",
   "channel": "stable",
   "build": "source",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.4.6",
-  "published_at": "2026-12-18T22:00:00Z",
+  "title": "Cortex Auto v4 4.4.7",
+  "published_at": "2026-12-19T10:00:00Z",
   "images": {},
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.4.6",
-    "commit": "f3b61e2a31eb06fd5e4d26adcade0c37886aefe0"
+    "tag": "v4.4.7",
+    "commit": "5d9358c124f4bdc5e78dd5c44f70b9d3a4773215"
   },
   "notes": {
-    "summary": "Uma conta no banco, um navegador: empresas com o mesmo login no banco passam a usar o mesmo navegador. Resolve o erro de reCAPTCHA do BV quando duas empresas usam o mesmo acesso.",
+    "summary": "Sem alertas de sessão com o banco fechado e sem alertas em dobro para o mesmo acesso. Inclui a 4.4.6: um navegador por conta no banco (resolve o reCAPTCHA do BV com acesso partilhado).",
     "highlights": [
       {
-        "title": "BV sem erro de reCAPTCHA com acesso partilhado",
-        "description": "Com uma empresa já dentro do BV, o login da segunda empresa com o mesmo usuário era recusado (\"Não foi possível validar o acesso (reCAPTCHA)\"). Agora as duas usam o mesmo navegador e a mesma sessão; as consultas continuam uma de cada vez por conta."
+        "title": "Banco fechado não gera alerta",
+        "description": "O BV fecha às 21h e encerra a sessão. Antes, isso abria \"Falha de recuperação da sessão\" e mandava lembretes por e-mail de 2 em 2 horas a noite toda. Agora, fora do horário do banco, os alertas de sessão não contam e o incidente que estava aberto fecha sem e-mail."
+      },
+      {
+        "title": "Um alerta por acesso",
+        "description": "Empresas com o mesmo login no banco recebiam o mesmo alerta duas vezes. Agora sai um só, pela empresa dona do navegador."
       }
     ],
     "changed": [
-      "Empresas com o mesmo login num banco (ligado) partilham o navegador desse banco. Com logins diferentes, cada empresa continua com o seu."
+      "Empresas com o mesmo login num banco partilham o navegador desse banco (4.4.6)."
     ],
-    "improved": [],
+    "improved": [
+      "Ao abrir o banco, a contagem de tempo sem sessão recomeça: o login automático tem o tempo dele antes de qualquer alerta."
+    ],
     "fixed": [
-      "BV: \"Não foi possível validar o acesso (reCAPTCHA)\" na segunda empresa com o mesmo acesso."
+      "Lembretes de \"Falha de recuperação da sessão\" a noite toda com o BV fechado.",
+      "BV: reCAPTCHA na segunda empresa com o mesmo acesso (4.4.6)."
     ],
-    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados. Pode ser preciso entrar de novo num banco que estava conectado só na segunda empresa.",
+    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
     "security": [],
     "cves": []
   }
