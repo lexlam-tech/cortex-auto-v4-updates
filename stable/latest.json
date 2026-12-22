@@ -1,42 +1,33 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.4.7",
+  "version": "4.4.8",
   "channel": "stable",
   "build": "source",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.4.7",
-  "published_at": "2026-12-19T10:00:00Z",
+  "title": "Cortex Auto v4 4.4.8",
+  "published_at": "2026-12-22T14:30:00Z",
   "images": {},
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.4.7",
-    "commit": "5d9358c124f4bdc5e78dd5c44f70b9d3a4773215"
+    "tag": "v4.4.8",
+    "commit": "ac6ce86f21a65719bc9296482bb851424b10117b"
   },
   "notes": {
-    "summary": "Sem alertas de sessão com o banco fechado e sem alertas em dobro para o mesmo acesso. Inclui a 4.4.6: um navegador por conta no banco (resolve o reCAPTCHA do BV com acesso partilhado).",
+    "summary": "A tela de entrada segue a cor da Identidade visual: o título, o brilho do fundo e a sombra do cartão deixam de ficar roxos.",
     "highlights": [
       {
-        "title": "Banco fechado não gera alerta",
-        "description": "O BV fecha às 21h e encerra a sessão. Antes, isso abria \"Falha de recuperação da sessão\" e mandava lembretes por e-mail de 2 em 2 horas a noite toda. Agora, fora do horário do banco, os alertas de sessão não contam e o incidente que estava aberto fecha sem e-mail."
-      },
-      {
-        "title": "Um alerta por acesso",
-        "description": "Empresas com o mesmo login no banco recebiam o mesmo alerta duas vezes. Agora sai um só, pela empresa dona do navegador."
+        "title": "Tela de entrada na cor da marca",
+        "description": "O \"É obrigação.\" do login tinha um degradê roxo fixo. Agora o degradê, o brilho do fundo e a sombra do cartão usam a cor principal escolhida em Configurações → Identidade visual."
       }
     ],
-    "changed": [
-      "Empresas com o mesmo login num banco partilham o navegador desse banco (4.4.6)."
-    ],
-    "improved": [
-      "Ao abrir o banco, a contagem de tempo sem sessão recomeça: o login automático tem o tempo dele antes de qualquer alerta."
-    ],
+    "changed": [],
+    "improved": [],
     "fixed": [
-      "Lembretes de \"Falha de recuperação da sessão\" a noite toda com o BV fechado.",
-      "BV: reCAPTCHA na segunda empresa com o mesmo acesso (4.4.6)."
+      "Título e sombra do login em roxo mesmo com outra cor na Identidade visual."
     ],
     "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
     "security": [],
