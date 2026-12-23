@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "product": "cortex-auto-v4",
+  "version": "4.4.9",
+  "channel": "stable",
+  "build": "source",
+  "min_compatible_version": "4.0.0",
+  "title": "Cortex Auto v4 4.4.9",
+  "published_at": "2026-12-23T11:00:00Z",
+  "images": {},
+  "migrations": {
+    "reversible": true
+  },
+  "git": {
+    "repository": "cortex-all/cortex-auto-v4",
+    "tag": "v4.4.9",
+    "commit": "ca9293ad2e825e401c9f1c930d60c414ef5f87f1"
+  },
+  "notes": {
+    "summary": "Os acessos passam a mostrar o IP e o local reais de quem entrou, e não o endereço do servidor.",
+    "highlights": [
+      {
+        "title": "IP e local reais nos acessos",
+        "description": "Com o site atrás do Cloudflare, todo login aparecia com o IP do próprio servidor (Hostinger, região de Campinas). Agora o alerta de novo login, as sessões ativas e a auditoria mostram o IP e o local de quem acessou. Os acessos já registrados não mudam."
+      }
+    ],
+    "changed": [],
+    "improved": [
+      "O limite de tentativas de login passa a contar cada pessoa pelo seu próprio IP."
+    ],
+    "fixed": [
+      "Alerta de \"Novo login\" com o IP e o local do servidor em vez do acesso real."
+    ],
+    "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
+    "security": [],
+    "cves": []
+  }
+}

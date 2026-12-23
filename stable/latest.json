@@ -1,33 +1,35 @@
 {
   "schema": 1,
   "product": "cortex-auto-v4",
-  "version": "4.4.8",
+  "version": "4.4.9",
   "channel": "stable",
   "build": "source",
   "min_compatible_version": "4.0.0",
-  "title": "Cortex Auto v4 4.4.8",
-  "published_at": "2026-12-22T14:30:00Z",
+  "title": "Cortex Auto v4 4.4.9",
+  "published_at": "2026-12-23T11:00:00Z",
   "images": {},
   "migrations": {
     "reversible": true
   },
   "git": {
     "repository": "cortex-all/cortex-auto-v4",
-    "tag": "v4.4.8",
-    "commit": "ac6ce86f21a65719bc9296482bb851424b10117b"
+    "tag": "v4.4.9",
+    "commit": "ca9293ad2e825e401c9f1c930d60c414ef5f87f1"
   },
   "notes": {
-    "summary": "A tela de entrada segue a cor da Identidade visual: o título, o brilho do fundo e a sombra do cartão deixam de ficar roxos.",
+    "summary": "Os acessos passam a mostrar o IP e o local reais de quem entrou, e não o endereço do servidor.",
     "highlights": [
       {
-        "title": "Tela de entrada na cor da marca",
-        "description": "O \"É obrigação.\" do login tinha um degradê roxo fixo. Agora o degradê, o brilho do fundo e a sombra do cartão usam a cor principal escolhida em Configurações → Identidade visual."
+        "title": "IP e local reais nos acessos",
+        "description": "Com o site atrás do Cloudflare, todo login aparecia com o IP do próprio servidor (Hostinger, região de Campinas). Agora o alerta de novo login, as sessões ativas e a auditoria mostram o IP e o local de quem acessou. Os acessos já registrados não mudam."
       }
     ],
     "changed": [],
-    "improved": [],
+    "improved": [
+      "O limite de tentativas de login passa a contar cada pessoa pelo seu próprio IP."
+    ],
     "fixed": [
-      "Título e sombra do login em roxo mesmo com outra cor na Identidade visual."
+      "Alerta de \"Novo login\" com o IP e o local do servidor em vez do acesso real."
     ],
     "impact": "A plataforma fica indisponível durante a atualização. Sem perda de dados.",
     "security": [],
